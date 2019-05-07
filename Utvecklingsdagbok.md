@@ -1,3 +1,21 @@
+### 2019-05-07
+
+**Vad gjorde jag idag?**
+* Jag fixade så att mina cirklar har en 1:1 ratio genom att sätta både höjden och bredden på the parent till dem till samma med vw. 
+* Centrerade dessa med flex och ändrade så att om man hovrar så kommer margin runt boxen att bli noll och cirkeln kommer bli större. Satte en transition på detta.
+* Lade in ikoner från material-icons i alla cirklar och justerade storleken på dessa genom att tillkalla alla element med klassen class="material-icons" som kommer från elementet med id:t id="square".
+* Fixade headern. Satte in en animation där. Genom att sätta position:relative och sedan använda @keyframes rör den sig åt höger och tillbaka. Satte så den inte slutar med animation-iteration-count: infinite; 
+* Satte in ett nav lite snabbt och kopplade det till javascript. 
+
+**Vad hade jag problem med?**
+* Jag hade svårt att centrera cirklarna i mitten av main men löste det genom att lägga den begränsande boxen i en annan box som fick täcka hela main. Kunde sedan använda display: flex för att centrera den. 
+* Fastnade även lite på hur jag skulle tillkalla endast vissa element när jag skulle ändra storlek och färg på ikonerna i cirklarna men löste som sagt det med #square .material-icons
+
+**Nästa gång ska jag...**
+* göra min "swipe" sida genom att lägga flera element på varandra och sedan använda javascript för att få dem att åka höger eller vänster beroende på vad du trycker och då även visar elementet som låg under. 
+* snygga till min meny och lägga en padding på länkarna. Ska även länka ihop de sidor jag börjat på.
+
+
 ### 2019-04-25
 Jag började med min yttre layout och gjorde ett grid med grid-template-areas. Lade in en ikon. Försökte göra mina fyra boxar så de fick en 1:1 ratio men det funkade inte riktigt, ska lösa det. Nästa gång ska jag fixa min layout till home sidan samt börja på min andra sida. Vill även lägga in en animation. 
 
