@@ -1,3 +1,19 @@
+### 2019-05-08
+
+**Vad gjorde jag idag?**
+* Jag lade in mina skisser (gjorde dem i början, bara glömt lägga in dem)
+* Jag länkade min like.html sida och började lite smått på den. 
+* Jag skapade tre stycken element och sedan inre element i dessa för att använda som informations-box och även där man ska trycka ja eller nej.
+* Satte en dotted border runt elementen. 
+
+**Vad hade jag problem med?**
+* Jag hade lite svårt med att få dessa att ligga på varandra. Löste det problemet genom att sätta position relative på parent elementet (så de andra elementen skulle förhålla sig till det och inte dokumentet) och sedan position absolute på de inre elementen. Centrerade dem med display flex och satte top på de inre till auto för att centrera. 
+
+**Nästa gång ska jag...**
+* sätta in ikoner. 
+* sätta in z-index så rätt element hamnar överst. 
+* få elementen att åka höger eller vänster beroende på vilken ikon du trycker på. 
+
 ### 2019-05-07
 
 **Vad gjorde jag idag?**
