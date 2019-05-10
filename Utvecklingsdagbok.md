@@ -1,3 +1,20 @@
+### 2019-05-09
+
+**Vad gjorde jag idag?**
+*Idag fixade jag klart min like sida.
+*Jag gjorde funktioner i javascript som till exempel lägger på ett element på profilen om man trycker tummen upp/tummen ner. Trycker man tummen upp läggs det till ett element som täcker hela profilen (la det i profil-elementet och satte width och height till 100%) och den får då en grön bakgrundsfärg. Jag satte opacity:n till 0,7 så man fortfarande ska se igenom. Samma fast med röd färg om man trycker tummen ner för att visa på att man dislike:at. 
+*Satte z-index på dem så den första hamnade längst fram och så vidare. 
+*Satte in mina ikoner, lade in två stycken element i boxen längst ner i profilerna och satte in mina ikoner där. Satte border-radius till 50% för att göra dem runda och satte sedan en border på dem för att få en cirkel runt mina ikoner. Centrerade dessa med display:flex och justify-content: center; align-items: center;. Dock så ville jag att mina ikoner skulle vara jämnt fördelade på min box längst ner i profilen så satte justify-content till display evenly istället. 
+*Satte in informationstexten i info-elementet. 
+
+**Vad hade jag problem med?**
+* Jag satte en transition på mitt profil-element eftersom dessa ska åka åt vänster och försvinna ur syn när man trycker på dem för att visa dem under. Problemet var att jag inte fick min transition att fungera. Detta var på grund av att jag inte satt left till något i själva profil-elementet utan bara sagt att när man trycker på en av "knapparna" så ska left vara -100vw. När jag satte left till något löste sig transition problemet. 
+*Detta gav dock upphov till ett nytt problem. Satte jag left till ett specefikt pixel antal blev den inte centrerad oavsett hur brev skärmen var som jag ville. Använde jag auto blev den centrerad men då fungerade inte transition igen. Jag fixade detta genom att sätta left till 50% och sedan använda transform: translate (-50%); vilket innebär att den flyttar något 50% till vänster vilket innebär att den tillsammans med left: 50% centrerar elementet. 
+
+**Nästa gång ska jag...**
+*Photoshoppa och lägga in profil-bilderna. 
+
+
 ### 2019-05-08
 
 **Vad gjorde jag idag?**
