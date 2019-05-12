@@ -8,6 +8,8 @@ Det svåraste var att inte få den att se likadan ut som alla andra projekt jag 
 **Vilka förbättringar skulle jag göra med obegränsat med tid?**
 Jag hade försökt göra den mer anpassbar för olika storlekar av de två enheterna. 
 
+Angående mina skisser. Det blev en hel del ändringar, många för att jag inte tyckte de skulle testa de saker vi lärt oss utan skulle endast kräva att jag skulle behöva lära mig nya saker, ofta javascript. Vissa följde jag ganska så bra med i till exempel desktop versionerna hade jag glömt att lägga till en meny under headern, vilket jag egentligen tänkt från början att göra.  
+
 ### 2019-05-12
 
 **Vad gjorde jag idag?**
