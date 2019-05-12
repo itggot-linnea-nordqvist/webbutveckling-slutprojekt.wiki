@@ -1,3 +1,19 @@
+### 2019-05-12
+
+*Vad gjorde jag idag?**
+* Jag lade in en font-family på min profil-sida, samt redigerade och lade in en profilbild där med (en för mobil, en för desktop. Jag lade även in en img.
+* Jag gjorde en yttre och inre-layout i mitt sms-dokument. Till desktop versionen satte jag dit två stycken reklam-boxar som jag i mobilversionen satte width till 0 för att de inte skulle synas. 
+* I menyn så satte jag list-style-type till none för att få bort prickarna framför. Satte att länkarna skulle display:block för att jag då skulle kunna hantera dem som vanliga box-element. Satte padding på den och även text-align center för att centrera texten i rutan. Använde hover för att göra rutans bakgrundsfärg lite mörkare när man höll musen över. 
+* Gjorde allt mer desktop-anpassat med media-queries. Gjorde några små-ändringar som tillexempel att justera visibility eller margin på element. Ibland ändrade jag grid-template-area. 
+* Jag snyggade till i DOM-träden lite så att det lättare gick att se vad som var vad.
+* Optimerade min kod lite, går säkert att optimera mycket mer men lyckades ändå ta bort ett 30-tal onödiga rader. 
+* Sorterade även upp dem i min CSS. Vet inte om det var nödvändigt men det störde mig lite att allt låg huller om buller. 
+
+**Vad hade jag problem med?**
+* När jag satte border runt mina element på min sms html-dokument så blev det dubbelt då de låg ovanpå varandra. Löste detta genom att endast sätta border-style på toppen och till vänster med border-top/left-style: solid. Satte då även border där nere på sista lådan med nth-child. 
+* Jag ville att alla mina länkar skulle vara jämt fördelade i min meny på desktopversionen eftersom de ligger horisontellt. Problemet var att i nav(menyn) så låg även en ikon som jag bara satt visibility:hidden på för att den inte skulle synas i desktop. Jag löste detta genom att sätta position:absolute på ul-listan och göra bredden till 100% för att den då skulle gå över ikonen. När jag gjort detta kunde jag med flex använda justify-content:space-evenly utan problem.
+
+
 ### 2019-05-11
 
 **Vad gjorde jag idag?**
