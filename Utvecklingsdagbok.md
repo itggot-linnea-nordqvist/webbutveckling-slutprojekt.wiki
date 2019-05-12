@@ -1,3 +1,13 @@
+**Vad var jag stoltast över?**
+Jag tror jag fick med det mesta vi lärt oss(?).
+Är även nöjd med att jag skrev såpass mycket som jag gjorde i min utvecklings-dagbok om man jämför med tidigare gånger. Det var lite dåligt i början av slutprojektet men sen gick det bättre. 
+
+**Vad var svårast?**
+Det svåraste var att inte få den att se likadan ut som alla andra projekt jag gjort och försöka utmana mig själv lite. Vet inte om det gick så vidare bra egentligen. Javascripten blev inte så himla snygg heller men jaja, det är ju inte det som testas. 
+
+**Vilka förbättringar skulle jag göra med obegränsat med tid?**
+Jag hade försökt göra den mer anpassbar för olika storlekar av de två enheterna. 
+
 ### 2019-05-12
 
 **Vad gjorde jag idag?**
