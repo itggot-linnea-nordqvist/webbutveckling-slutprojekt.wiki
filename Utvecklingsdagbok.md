@@ -1,3 +1,20 @@
+### 2019-05-11
+
+**Vad gjorde jag idag?**
+* Jag redigerade alla profilbilderna i photoshop och lade in dem. Jag använde layer mask för att redigera och satte även några filter på vissa. Gjorde två versioner av alla, en för desktop och en för mobil. Mobilversionen anpassade jag storleken efter den största mobil-versionen så den skulle passa alla. 
+* Jag gjorde min quiz-sidan. Inget jätte komplicerat. Satte en reklam-ruta längst ner och satte position fixed på den så den alltid skulle hänga med när man scrollade som de brukar göra. Länkade även två andra sidor som bekräftade om man svarat rätt eller fel. 
+* Gjorde layouten till min profil-html sida med grid-template-area eftersom det var det enklaste och smidigaste alternativet. Gjorde en informations-box som länkar till informationen på samma dokument genom att sätta id på alla element jag ville länka till. Använde nth-child(2n) för att sätta en större margin på varannan punkt i listan.
+
+**Vad hade jag problem med?**
+* När jag skulle sätta länkarna till om man svarat rätt eller fel ville jag att man skulle kunna klicka på hela boxen och inte bara på texten inuti för att komma dit. Jag löste detta genom att sätta länken inuti box-elementet men sedan sätta display:block på länken och göra höjden och bredden till 100% av the parent vilket då var boxen. 
+* Mitt photoshop program krånglade lite och den vita färgen jag använde när jag skulle använda layers och mask blev svart av någon anledning. Installerade om alla grundinställningarna för att lösa det, tog dock alldeles för mycket tid att lösa det. 
+* Visste inte hur jag skulle placera mina edit-element vid sidan av de andra i profil-html sida. Kom fram till att position absolute var det bästa alternativet. Problemet var att den förhöll sig till body vilket blev helt fel. Satte position:relative på de element som de skulle förhålla sig till och problemet löste sig. 
+
+**Nästa gång ska jag...**
+* Lägga in en roligare font till några av sidorna och även lägga in en profil-bild som är till användaren. 
+* Ska fixa SMS-sidan
+* Ska fixa menyn samt göra allt desktop-anpassat. 
+
 ### 2019-05-09
 
 **Vad gjorde jag idag?**
