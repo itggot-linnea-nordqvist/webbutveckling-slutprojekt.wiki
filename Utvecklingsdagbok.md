@@ -8,15 +8,15 @@ Det svåraste var att inte få den att se likadan ut som alla andra projekt jag 
 **Vilka förbättringar skulle jag göra med obegränsat med tid?**
 Jag hade försökt göra den mer anpassbar för olika storlekar av de två enheterna. 
 
-Angående mina skisser. Det blev en hel del ändringar, många för att jag inte tyckte de skulle testa de saker vi lärt oss utan skulle endast kräva att jag skulle behöva lära mig nya saker, ofta javascript. Vissa följde jag ganska så bra med i till exempel desktop versionerna hade jag glömt att lägga till en meny under headern, vilket jag egentligen tänkt från början att göra.  
+Angående mina skisser. Det blev en hel del ändringar, många för att jag inte tyckte de skulle testa de saker vi lärt oss utan skulle endast kräva att jag skulle behöva lära mig nya saker, ofta javascript. Vissa följde jag ganska så bra med i till exempel desktop versionerna hade jag glömt att lägga till en meny under headern (gjorde dock nya skisser innan desktop), vilket jag egentligen tänkt från början att göra.  
 
 ### 2019-05-12
 
 **Vad gjorde jag idag?**
 * Jag lade in en font-family på min profil-sida, samt redigerade och lade in en profilbild där med (en för mobil, en för desktop. Jag lade även in en img.
 * Jag gjorde en yttre och inre-layout i mitt sms-dokument. Till desktop versionen satte jag dit två stycken reklam-boxar som jag i mobilversionen satte width till 0 för att de inte skulle synas. 
-* I menyn så satte jag list-style-type till none för att få bort prickarna framför. Satte att länkarna skulle display:block för att jag då skulle kunna hantera dem som vanliga box-element. Satte padding på den och även text-align center för att centrera texten i rutan. Använde hover för att göra rutans bakgrundsfärg lite mörkare när man höll musen över. 
-* Gjorde allt mer desktop-anpassat med media-queries. Gjorde några små-ändringar som tillexempel att justera visibility eller margin på element. Ibland ändrade jag grid-template-area. 
+* Gjorde den sida som var tänkt till meny till home-page istället och skissade en ny meny. I menyn så satte jag list-style-type till none för att få bort prickarna framför. Satte att länkarna skulle display:block för att jag då skulle kunna hantera dem som vanliga box-element. Satte padding på den och även text-align center för att centrera texten i rutan. Använde hover för att göra rutans bakgrundsfärg lite mörkare när man höll musen över. Jag gjorde även valet här att göra nav till en meny som glider in från sidan med hambugarmenyn och göra den jag tänkt till menyn i skisserna till en egen html-sida. Satte även menyn under headern för desktop eftersom den skulle vara synlig. Eftersom den inte låg i wrappern kunde jag inte använda grid-template-area utan fick sätta ett grid-gap där jag kunde lägga menyn efter att ha satt position:absolute och top till den höjd som headern var. 
+* Gjorde allt mer desktop-anpassat med media-queries. Gjorde några små-ändringar som till exempel att justera visibility eller margin på element. Ibland ändrade jag grid-template-area. Innan jag gjorde den desktop anpassad gjorde jag nya skisser eftersom vissa av mina var lite för simpla. 
 * Jag snyggade till i DOM-träden lite så att det lättare gick att se vad som var vad.
 * Optimerade min kod lite, går säkert att optimera mycket mer men lyckades ändå ta bort ett 30-tal onödiga rader. 
 * Sorterade även upp dem i min CSS. Vet inte om det var nödvändigt men det störde mig lite att allt låg huller om buller. 
@@ -28,13 +28,13 @@ Angående mina skisser. Det blev en hel del ändringar, många för att jag inte
 ### 2019-05-11
 
 **Vad gjorde jag idag?**
-* Jag redigerade alla profilbilderna i photoshop och lade in dem. Jag använde layer mask för att redigera och satte även några filter på vissa. Gjorde två versioner av alla, en för desktop och en för mobil. Mobilversionen anpassade jag storleken efter den största mobil-versionen så den skulle passa alla. 
+* Jag redigerade alla profilbilderna i photoshop och lade in dem. Jag använde lagermask för att redigera och satte även några filter på vissa. Gjorde två versioner av alla, en för desktop och en för mobil. Mobilversionen anpassade jag storleken efter den största mobil-versionen så den skulle passa alla. 
 * Jag gjorde min quiz-sidan. Inget jätte komplicerat. Satte en reklam-ruta längst ner och satte position fixed på den så den alltid skulle hänga med när man scrollade som de brukar göra. Länkade även två andra sidor som bekräftade om man svarat rätt eller fel. 
-* Gjorde layouten till min profil-html sida med grid-template-area eftersom det var det enklaste och smidigaste alternativet. Gjorde en informations-box som länkar till informationen på samma dokument genom att sätta id på alla element jag ville länka till. Använde nth-child(2n) för att sätta en större margin på varannan punkt i listan.
+* Gjorde layouten till min profil-html sida med grid-template-area eftersom det var det enklaste och smidigaste alternativet. Gjorde en informations-box som länkar till informationen på samma dokument genom att sätta id på alla element jag ville länka till. Använde nth-child(2n) för att sätta en större margin på varannan punkt i listan. Bestämde mig för att strunta i det elementet i mina skisser där det endast stod att man behövde betala för att låsa upp. Kände att det inte skulle visa allt som jag ville visa och lade därför till flera element efter varandra istället. 
 
 **Vad hade jag problem med?**
 * När jag skulle sätta länkarna till om man svarat rätt eller fel ville jag att man skulle kunna klicka på hela boxen och inte bara på texten inuti för att komma dit. Jag löste detta genom att sätta länken inuti box-elementet men sedan sätta display:block på länken och göra höjden och bredden till 100% av the parent vilket då var boxen. 
-* Mitt photoshop program krånglade lite och den vita färgen jag använde när jag skulle använda layers och mask blev svart av någon anledning. Installerade om alla grundinställningarna för att lösa det, tog dock alldeles för mycket tid att lösa det. 
+* Mitt photoshop program krånglade lite och den vita färgen jag använde när jag skulle använda layers och lagermask blev svart av någon anledning. Installerade om alla grundinställningarna för att lösa det, tog dock alldeles för mycket tid att lösa det. 
 * Visste inte hur jag skulle placera mina edit-element vid sidan av de andra i profil-html sida. Kom fram till att position absolute var det bästa alternativet. Problemet var att den förhöll sig till body vilket blev helt fel. Satte position:relative på de element som de skulle förhålla sig till och problemet löste sig. 
 
 **Nästa gång ska jag...**
